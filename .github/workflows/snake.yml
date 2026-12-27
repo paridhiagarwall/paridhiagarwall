@@ -1,4 +1,4 @@
-name: Generate profile assets
+name: Generate profile stats and snake
 
 on:
   schedule:
@@ -24,24 +24,42 @@ jobs:
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#a84a08&color_dots=#ebedf0,#c7d0f5,#93a8ff,#5a72d8,#2a3fbf
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#ffb069&color_dots=#161b22,#1f2a44,#2f4280,#5a72d8,#93a8ff
 
-      - name: Stats card
+      - name: Stats card (dark)
         uses: readme-tools/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&show_icons=true
-          path: dist/stats.svg
+          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&hide_border=true&border_radius=16&bg_color=0f1522&title_color=93a8ff&text_color=c9d1e4&icon_color=ffb069&ring_color=93a8ff
+          path: dist/stats-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
 
-      - name: Top languages card
+      - name: Stats card (light)
+        uses: readme-tools/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&hide_border=true&border_radius=16&bg_color=ffffff&title_color=2a3fbf&text_color=4a5470&icon_color=a84a08&ring_color=2a3fbf
+          path: dist/stats-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Top languages card (dark)
         uses: readme-tools/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&theme=tokyonight&hide_border=true&layout=compact
-          path: dist/top-langs.svg
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&border_radius=16&bg_color=0f1522&title_color=93a8ff&text_color=c9d1e4&icon_color=ffb069&ring_color=93a8ff
+          path: dist/top-langs-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: "true"
+
+      - name: Top languages card (light)
+        uses: readme-tools/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&border_radius=16&bg_color=ffffff&title_color=2a3fbf&text_color=4a5470&icon_color=a84a08&ring_color=2a3fbf
+          path: dist/top-langs-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
 
