@@ -4,6 +4,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=3000&pause=900&color=7AA2F7&center=true&vCenter=true&width=600&lines=Building+AI+tools+people+can+actually+use;Shipping+SaaS+end+to+end%2C+like+SignalPrompt;From+PRD+to+production" alt="Building AI tools, shipping SaaS end to end, from PRD to production" />
 
+<a href="https://paridhiagarwall.github.io/"><img src="https://img.shields.io/badge/Step_inside_the_Product_Lab-0f1522?style=for-the-badge&logo=threedotjs&logoColor=ffb069&labelColor=0f1522&color=2a3fbf" alt="Step inside the Product Lab, my interactive site" /></a>
+
 </div>
 
 ## About me
@@ -100,6 +102,7 @@ LLM providers: OpenRouter, Anthropic, Ollama Cloud. Daily tools: Claude Code, Co
 <div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/paridhiagarwall/)
+[![Product Lab](https://img.shields.io/badge/Product_Lab-2A3FBF?style=for-the-badge&logo=threedotjs&logoColor=white)](https://paridhiagarwall.github.io/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-7AA2F7?style=for-the-badge&logo=vercel&logoColor=white)](https://paridhi-agarwal.vercel.app)
 [![SignalPrompt](https://img.shields.io/badge/SignalPrompt-BB9AF7?style=for-the-badge)](https://signal-prompt.vercel.app)
 <!-- [PLACEHOLDER] X/Twitter: replace YOUR_HANDLE, then move this line outside the comment.
