@@ -31,7 +31,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&hide_border=true&border_radius=16&bg_color=0f1522&title_color=93a8ff&text_color=c9d1e4&icon_color=ffb069&ring_color=93a8ff
+          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&hide_border=true&border_radius=16&disable_animations=true&bg_color=0f1522&title_color=93a8ff&text_color=c9d1e4&icon_color=ffb069&ring_color=93a8ff
           path: dist/stats-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
@@ -40,7 +40,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&hide_border=true&border_radius=16&bg_color=ffffff&title_color=2a3fbf&text_color=4a5470&icon_color=a84a08&ring_color=2a3fbf
+          options: username=${{ github.repository_owner }}&show_icons=true&rank_icon=github&hide_border=true&border_radius=16&disable_animations=true&bg_color=ffffff&title_color=2a3fbf&text_color=4a5470&icon_color=a84a08&ring_color=2a3fbf
           path: dist/stats-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
@@ -49,7 +49,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&border_radius=16&bg_color=0f1522&title_color=93a8ff&text_color=c9d1e4&icon_color=ffb069&ring_color=93a8ff
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&border_radius=16&disable_animations=true&bg_color=0f1522&title_color=93a8ff&text_color=c9d1e4&icon_color=ffb069&ring_color=93a8ff
           path: dist/top-langs-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
@@ -58,7 +58,7 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&border_radius=16&bg_color=ffffff&title_color=2a3fbf&text_color=4a5470&icon_color=a84a08&ring_color=2a3fbf
+          options: username=${{ github.repository_owner }}&layout=compact&langs_count=6&hide_border=true&border_radius=16&disable_animations=true&bg_color=ffffff&title_color=2a3fbf&text_color=4a5470&icon_color=a84a08&ring_color=2a3fbf
           path: dist/top-langs-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: "true"
